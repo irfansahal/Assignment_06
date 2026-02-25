@@ -14,4 +14,4 @@
 [overview video-3 link](https://drive.google.com/file/d/1a1FAINP8syDkSZVruOapswswEhLCwyOl/view?usp=drive_link)
 
 
->I couldn' show  whole overview in one overview video so had to make three videos, so I am sorry for that if it cause >any issues for you
+>I couldn' show  whole overview in one overview video so I had to make three videos, so I am sorry for that if it cause any issues for you
