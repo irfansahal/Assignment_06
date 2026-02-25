@@ -4,7 +4,7 @@
 
 ### Email : irfansahal1998@gmail.com
 
-[Live deployment link](https://delightful-fairy-658375.netlify.app/home)
+[Live deployment link](https://delightful-fairy-658375.netlify.app/)
 ---
 
 [overview video-1 link](https://drive.google.com/file/d/1oYFIzkTJYeKaU_OrY2KMPbAAFQqfpyFe/view?usp=drive_link)
